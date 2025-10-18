@@ -1,0 +1,11 @@
+<div class="outer-container">
+    @for(favorite of favorites(); track favorite.id) {
+    <div class="card-container">
+        <mat-card>
+            <a [routerLink]="['/photos', favorite.id]">
+                <img [src]="favorite.url" [alt]="favorite.id">
+            </a>
+        </mat-card>
+    </div>
+    }
+</div>

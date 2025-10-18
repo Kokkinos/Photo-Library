@@ -1,0 +1,29 @@
+.outer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+    margin: 20px;
+    cursor: pointer;
+}
+
+.card-container {
+    width: 100%;
+    height: auto;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 81%);
+    transition: height 0.3s ease;
+    a {
+        display: block;
+        text-decoration: none;
+    }
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+}
+
+.card-container:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 24px rgb(0 0 0 / 81%);
+}

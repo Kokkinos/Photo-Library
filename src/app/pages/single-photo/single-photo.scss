@@ -1,0 +1,26 @@
+.single-photo-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.single-photo-container mat-card {
+    box-shadow: 0 4px 8px rgb(0 0 0 / 83%)
+}
+
+.single-photo-container img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.btn-container {
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+
+    button {
+        font-size: large;
+        color: var(--mat-sys-on-error-container);
+    }
+}

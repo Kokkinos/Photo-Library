@@ -1,0 +1,20 @@
+<div class="outer-container">
+    @for(photo of photos(); track photo.id) {
+    <div class="card-container">
+        <mat-card (click)="onClick(photo)">
+            <div class="image-wrapper">
+                <img [src]="photo.url" [alt]="photo.id">
+
+                @if(photo.isFavorite) {
+                <mat-icon class="favorite">favorite</mat-icon>
+                }
+            </div>
+        </mat-card>
+    </div>
+    }
+</div>
+@if(loading) {
+<div class="loader">
+    <mat-progress-spinner mode="indeterminate"></mat-progress-spinner>
+</div>
+}

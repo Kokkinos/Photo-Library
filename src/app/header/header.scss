@@ -1,0 +1,26 @@
+.app-toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    background-color: var(--mat-sys-secondary-container);
+    gap: 20px;
+    padding: 12px;
+}
+
+.app-title {
+    margin-left: 8px;
+    font-weight: 600;
+}
+
+.btn-text {
+    margin-left: 6px;
+    text-decoration: none;
+    font-size: large;
+}
+
+.active {
+    color: rgba(0, 72, 255, 0.396);
+}
+    
